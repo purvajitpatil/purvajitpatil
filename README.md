@@ -27,6 +27,13 @@ That's why instead of just calling a vector database API, I built one. And why i
 
 <br/>
 
+## 🌍 Open Source Contributions
+
+- **[mne-tools/mne-python](https://github.com/mne-tools/mne-python)** — [PR #14700](https://github.com/mne-tools/mne-python/pull/14700) · [PR #14722](https://github.com/mne-tools/mne-python/pull/14722): documentation improvements to the cortical signal suppression example and a GUI sensor-highlighting fix.
+- **[jenkinsci/ghprb-plugin](https://github.com/jenkinsci/ghprb-plugin)** — [PR #1025](https://github.com/jenkinsci/ghprb-plugin/pull/1025): added `pull_request_review` webhook support (closes #622).
+
+<br/>
+
 ## 🚀 Featured Projects
 
 ### 💞 [TDC Matchmaker Dashboard](https://github.com/purvajitpatil/tdc-matchmaker-dashboard) — [**Live Demo →**](https://tdc-matchmaker-dashboard.vercel.app)
