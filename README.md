@@ -19,3 +19,46 @@ purvajit = {
     "exploring": ["ML infrastructure", "distributed systems", "applied AI"],
     "looking_for": "Student Researcher / SWE internships (ML Infra, Backend, AI)",
 }
+```
+
+## Featured projects
+
+### [WeatherGPT](https://github.com/purvajitpatil/weathergpt) · [Live app](https://weathergpt-azure-mu.vercel.app)
+Weather, air quality and official warnings for any place, with an AI assistant that shows its sources.
+- Assistant with 28 weather tools and 8 languages; every number is looked up, not guessed
+- Six models trained on NOAA forecasts; mean temperature error down from 2.01 °C to 1.77 °C on unseen stations
+
+`TypeScript` `React` `Node.js` `Python` `PostgreSQL` `Docker`
+
+### [Smart Resort 360](https://github.com/purvajitpatil/smart-resort-360)
+Guest and staff apps for resort operations, on one FastAPI backend.
+- Routes each request by type and time of day, sets an SLA and escalates overdue ones
+- Remembers guest preferences across stays, and lets guests delete them; 99 backend tests
+
+`Python` `FastAPI` `React` `SQLAlchemy` `Docker`
+
+### [UE-Trust](https://github.com/purvajitpatil/UE-Trust)
+Trust scores for 5G devices, based on how they behave towards the core network.
+- Detects five attack types, including SIM spoofing and registration floods
+- 0.95 macro F1 on synthetic data; not yet run against a live 5G core
+
+`Go` `Python` `XGBoost` `C++` `Prometheus`
+
+### [TERVI](https://github.com/purvajitpatil/TERVI-Ai_Basedtradingbot)
+Quantitative research and paper-trading platform. Educational only.
+- Python engine for backtests, options pricing, portfolio and risk analysis
+- The AI copilot only rewords results the engine has calculated
+
+`React` `Node.js` `FastAPI` `NumPy` `MongoDB` `Redis`
+
+## Open source
+
+- **[MNE-Python](https://github.com/mne-tools/mne-python)**: documentation example fix, merged ([#14700](https://github.com/mne-tools/mne-python/pull/14700)); submitted a sensor highlighting fix for the dipole-fit GUI ([#14722](https://github.com/mne-tools/mne-python/pull/14722))
+- **[Jenkins ghprb-plugin](https://github.com/jenkinsci/ghprb-plugin)**: submitted `pull_request_review` webhook support ([#1025](https://github.com/jenkinsci/ghprb-plugin/pull/1025))
+
+## Tech stack
+
+**Languages:** Python, TypeScript, JavaScript, C++, SQL  
+**Backend and AI:** FastAPI, Node.js, Express, LangGraph, scikit-learn, XGBoost  
+**Frontend:** React, Next.js, Tailwind CSS  
+**Data and tools:** PostgreSQL, MongoDB, Redis, Docker, Git
