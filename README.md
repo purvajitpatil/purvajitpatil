@@ -23,6 +23,23 @@ purvajit = {
 
 ## Featured projects
 
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/weathergpt"><img src="assets/weathergpt.jpg" alt="WeatherGPT: weather for Pune" /><br /><b>WeatherGPT</b></a></td>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/smart-resort-360"><img src="assets/smart-resort-360.jpg" alt="Smart Resort 360: staff dashboard" /><br /><b>Smart Resort 360</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/UE-Trust"><img src="assets/ue-trust.jpg" alt="UE-Trust: 5G trust dashboard" /><br /><b>UE-Trust</b></a></td>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/TERVI-Ai_Basedtradingbot"><img src="assets/tervi.jpg" alt="TERVI: trading research dashboard" /><br /><b>TERVI</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/Velora-AI"><img src="assets/velora.jpg" alt="Velora AI: processed document" /><br /><b>Velora AI</b></a></td>
+    <td width="50%" align="center"><a href="https://github.com/purvajitpatil/rideup"><img src="assets/rideup.jpg" alt="RideUp: ride booking map" /><br /><b>RideUp</b></a></td>
+  </tr>
+</table>
+
+Screenshots are from the running apps, with demo data except for WeatherGPT and the RideUp map.
+
 ### [WeatherGPT](https://github.com/purvajitpatil/weathergpt) · [Live app](https://weathergpt-azure-mu.vercel.app)
 Weather, air quality and official warnings for any place, with an AI assistant that shows its sources.
 - Assistant with more than 25 tools and 8 languages; every number is looked up, not guessed
@@ -57,6 +74,18 @@ Quantitative research and paper-trading platform. Educational only.
 - The AI copilot only rewords results the engine has calculated
 
 `React` `Node.js` `FastAPI` `NumPy` `MongoDB` `Redis`
+
+### [Velora AI](https://github.com/purvajitpatil/Velora-AI)
+Upload a business document and get its type, key fields, priority, summary and a suggested next step.
+- LangGraph workflow of five steps, with an audit log and team workspaces
+
+`Python` `LangGraph` `FastAPI` `Next.js`
+
+### [RideUp](https://github.com/purvajitpatil/rideup)
+Ride booking with live driver tracking, for riders and drivers.
+- Accepting a ride is one atomic database update, so two drivers can never take the same request
+
+`React` `Node.js` `Socket.IO` `MongoDB`
 
 ## Open source
 
