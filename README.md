@@ -25,7 +25,7 @@ purvajit = {
 
 ### [WeatherGPT](https://github.com/purvajitpatil/weathergpt) · [Live app](https://weathergpt-azure-mu.vercel.app)
 Weather, air quality and official warnings for any place, with an AI assistant that shows its sources.
-- Assistant with 28 weather tools and 8 languages; every number is looked up, not guessed
+- Assistant with more than 25 tools and 8 languages; every number is looked up, not guessed
 - Six models trained on NOAA forecasts; mean temperature error down from 2.01 °C to 1.77 °C on unseen stations
 
 `TypeScript` `React` `Node.js` `Python` `PostgreSQL` `Docker`
