@@ -14,7 +14,7 @@
 
 ```python
 purvajit = {
-    "role": "Third-year IT student, Bharti Vidyapeeth College of Engineering",
+    "role": "Third-year IT student, Bharati Vidyapeeth College of Engineering",
     "builds_with": ["Python", "AI/ML pipelines", "RAG", "backend services"],
     "exploring": ["ML infrastructure", "distributed systems", "applied AI"],
     "looking_for": "Student Researcher / SWE internships (ML Infra, Backend, AI)",
@@ -29,6 +29,13 @@ Weather, air quality and official warnings for any place, with an AI assistant t
 - Six models trained on NOAA forecasts; mean temperature error down from 2.01 °C to 1.77 °C on unseen stations
 
 `TypeScript` `React` `Node.js` `Python` `PostgreSQL` `Docker`
+
+### [Document Copilot](https://github.com/purvajitpatil/document-copilot)
+Answers questions about SEC filings, with a citation for every claim.
+- Vector and full-text search merged with reciprocal rank fusion
+- Checks each citation against its source passage, and shows no answer if one fails
+
+`Python` `FastAPI` `Pydantic AI` `pgvector` `React`
 
 ### [Smart Resort 360](https://github.com/purvajitpatil/smart-resort-360)
 Guest and staff apps for resort operations, on one FastAPI backend.
@@ -59,6 +66,6 @@ Quantitative research and paper-trading platform. Educational only.
 ## Tech stack
 
 **Languages:** Python, TypeScript, JavaScript, C++, SQL  
-**Backend and AI:** FastAPI, Node.js, Express, LangGraph, scikit-learn, XGBoost  
+**Backend and AI:** FastAPI, Node.js, Express, LangGraph, Pydantic AI, scikit-learn, XGBoost  
 **Frontend:** React, Next.js, Tailwind CSS  
 **Data and tools:** PostgreSQL, MongoDB, Redis, Docker, Git
