@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:7c3aed&height=170&section=header&text=Purvajit%20Patil&fontSize=48&fontColor=ffffff&desc=AI%2FML%20%7C%20Backend%20%7C%20Full-Stack&descAlignY=72&descSize=17" width="100%" alt="Purvajit Patil" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:7c3aed&height=170&section=header&text=Purvajit%20Patil&fontSize=48&fontColor=ffffff&desc=AI%2FML%20and%20backend%20engineering&descAlignY=72&descSize=17" width="100%" alt="Purvajit Patil: AI/ML and backend engineering" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Python+%7C+AI+Pipelines+%7C+Backend;RAG+systems+and+LLM+tooling;Open+to+Software+%2F+ML+internships" alt="Typing SVG" />
 
@@ -9,6 +9,9 @@
 ![Views](https://komarev.com/ghpvc/?username=purvajitpatil&color=7c3aed&style=flat-square&label=Profile+views)
 
 </div>
+
+I build AI and machine-learning systems and the backends that run them: retrieval with checked citations, trained models
+with honest baselines, and APIs with tests and CI.
 
 ## `> whoami`
 
@@ -22,6 +25,8 @@ purvajit = {
 ```
 
 ## Featured projects
+
+AI and machine learning first, then backend. Each one has tests, CI, and a README that says what is not done yet.
 
 <table>
   <tr>
@@ -54,23 +59,16 @@ Answers questions about SEC filings, with a citation for every claim.
 
 `Python` `FastAPI` `Pydantic AI` `pgvector` `React`
 
-### [Smart Resort 360](https://github.com/purvajitpatil/smart-resort-360)
-Guest and staff apps for resort operations, on one FastAPI backend.
-- Routes each request by type and time of day, sets an SLA and escalates overdue ones
-- Remembers guest preferences across stays, and lets guests delete them; 99 backend tests
-
-`Python` `FastAPI` `React` `SQLAlchemy` `Docker`
-
 ### [UE-Trust](https://github.com/purvajitpatil/UE-Trust)
 Trust scores for 5G devices, based on how they behave towards the core network.
 - Detects five attack types, including SIM spoofing and registration floods
-- 0.95 macro F1 on synthetic data; not yet run against a live 5G core
+- 0.95 macro F1 against 0.87 for logistic regression and 0.76 for hand-written rules, [on synthetic data](https://github.com/purvajitpatil/UE-Trust/blob/main/docs/evaluation.md); not yet run against a live 5G core
 
 `Go` `Python` `XGBoost` `C++` `Prometheus`
 
 ### [TERVI](https://github.com/purvajitpatil/TERVI-Ai_Basedtradingbot)
 Quantitative research and paper-trading platform. Educational only.
-- Python engine for backtests, options pricing, portfolio and risk analysis
+- Python engine for backtests, options pricing, portfolio and risk analysis, [checked against known answers](https://github.com/purvajitpatil/TERVI-Ai_Basedtradingbot/blob/main/docs/validation.md)
 - The AI copilot only rewords results the engine has calculated
 
 `React` `Node.js` `FastAPI` `NumPy` `MongoDB` `Redis`
@@ -81,6 +79,13 @@ Upload a business document and get its type, key fields, priority, summary and a
 
 `Python` `LangGraph` `FastAPI` `Next.js`
 
+### [Smart Resort 360](https://github.com/purvajitpatil/smart-resort-360)
+Guest and staff apps for resort operations, on one FastAPI backend.
+- Routes each request by type and time of day, sets an SLA and escalates overdue ones
+- Remembers guest preferences across stays, and lets guests delete them; 117 backend tests on SQLite and PostgreSQL
+
+`Python` `FastAPI` `React` `SQLAlchemy` `Docker`
+
 ### [RideUp](https://github.com/purvajitpatil/rideup)
 Ride booking with live driver tracking, for riders and drivers.
 - Accepting a ride is one atomic database update, so two drivers can never take the same request
@@ -89,8 +94,12 @@ Ride booking with live driver tracking, for riders and drivers.
 
 ## Open source
 
-- **[MNE-Python](https://github.com/mne-tools/mne-python)**: documentation example fix, merged ([#14700](https://github.com/mne-tools/mne-python/pull/14700)); submitted a sensor highlighting fix for the dipole-fit GUI ([#14722](https://github.com/mne-tools/mne-python/pull/14722))
-- **[Jenkins ghprb-plugin](https://github.com/jenkinsci/ghprb-plugin)**: submitted `pull_request_review` webhook support ([#1025](https://github.com/jenkinsci/ghprb-plugin/pull/1025))
+| Project | Contribution | State, December 2026 |
+|---|---|---|
+| [MNE-Python](https://github.com/mne-tools/mne-python) (brain signal analysis) | Documentation example fix, [#14700](https://github.com/mne-tools/mne-python/pull/14700) | **Merged** |
+| [MNE-Python](https://github.com/mne-tools/mne-python) | Sensor highlighting in the dipole-fit GUI, [#14722](https://github.com/mne-tools/mne-python/pull/14722) | Open |
+| [Jenkins ghprb-plugin](https://github.com/jenkinsci/ghprb-plugin) | `pull_request_review` webhook support, [#1025](https://github.com/jenkinsci/ghprb-plugin/pull/1025) | Open |
+| [SunPy](https://github.com/sunpy/sunpy) (solar physics) | One docstring style for time inputs, [#8981](https://github.com/sunpy/sunpy/pull/8981) | Open |
 
 ## Tech stack
 
