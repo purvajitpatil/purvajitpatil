@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Python+%7C+AI+Pipelines+%7C+Backend;RAG+systems+and+LLM+tooling;Open+to+Software+%2F+ML+internships" alt="Typing SVG" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-purvajit.online-7c3aed?style=flat-square)](https://purvajit.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/purvajit-patil-2100b3241/)
 [![Email](https://img.shields.io/badge/Email-7c3aed?style=flat-square&logo=gmail&logoColor=white)](mailto:poorvjeet01@gmail.com)
 ![Views](https://komarev.com/ghpvc/?username=purvajitpatil&color=7c3aed&style=flat-square&label=Profile+views)
